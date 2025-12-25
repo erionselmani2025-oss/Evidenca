@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b2a4a" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="apple-touch-icon" href="./icons/icon-192.png" />
+<link rel="stylesheet" href="./styles.css" />
+<title>Evidenca 2026</title>
+</head>
+
+<body>
+<header class="app-header">
+<div class="brand">
+<img src="./icons/icon-192.png" class="brand-logo" alt="Logo" />
+<div class="brand-text">
+<div class="brand-title">EVIDENCA 2026</div>
+<div class="brand-subtitle">Kosovo Police — Daily Log</div>
+</div>
+</div>
+
+<div class="controls">
+<label class="control">
+<span>Muaji</span>
+<select id="monthSelect"></select>
+</label>
+
+<button id="resetMonthBtn" class="btn secondary">Reset muajin</button>
+<button id="exportBtn" class="btn">Export CSV</button>
+</div>
+</header>
+
+<main class="container">
+<section class="table-card">
+<div class="table-wrap">
+<table id="logTable">
+<thead>
+<tr>
+<th>Muaji</th>
+<th>Data</th>
+<th>Status</th>
+<th>Njësia</th>
+<th>Pozita</th>
+<th>Raste</th>
+<th>Shënime zyrtare</th>
+<th>Raporte polici</th>
+<th>Tiketa trafiku</th>
+<th>Info inteligjente</th>
+</tr>
+</thead>
+<tbody></tbody>
+<tfoot>
+<tr class="totals-row">
+<td colspan="5">TOTAL (muaji i zgjedhur)</td>
+<td id="t_cases">0</td>
+<td id="t_notes">0</td>
+<td id="t_reports">0</td>
+<td id="t_tickets">0</td>
+<td id="t_intel">0</td>
+</tr>
+</tfoot>
+</table>
+</div>
+<p class="hint">
+Tip: “Add to Home Screen” në iPhone për ta pas si app.
+</p>
+</section>
+</main>
+
+<script src="./app.js"></script>
+</body>
+</html>
